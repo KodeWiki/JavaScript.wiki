@@ -77,6 +77,7 @@ console.log('abc' === 'abc')        // true
 console.log(Number('34'))           // 34
 console.log(String(34))             // '34'
 console.log(Boolean(undefined))     // false
+console.log(Number('three'))        // NaN
 ```
 
 ### Booleans
