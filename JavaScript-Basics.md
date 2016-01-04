@@ -19,7 +19,7 @@ isNaN('3')                  // false
 isNaN('three')              // true
 
 console.log(NaN == NaN)     // one non-sensical math op is not equal to other
-(9 / 0) === (8 / 0)         // true! how can one infinite number be equal to another ?
+(9 / 0) === (8 / 0)         // true! how can one infinite number be equal to another?
 ```
 
 
