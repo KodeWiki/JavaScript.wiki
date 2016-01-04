@@ -4,8 +4,4 @@
 - [Type Coercion](https://github.com/NishantWiki/JavaScript/wiki/JavaScript-Basics#type-coercion)
 - [Booleans](https://github.com/NishantWiki/JavaScript/wiki/JavaScript-Basics#booleans)
 - [Conditionals and Loops](https://github.com/NishantWiki/JavaScript/wiki/JavaScript-Basics#conditional-statements-and-loops)
-
-***
 [Functions](https://github.com/NishantWiki/JavaScript/wiki/Functions)
-
-***
