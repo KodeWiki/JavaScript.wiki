@@ -1,0 +1,1 @@
+[**Next** (Functions)](https://github.com/NishantWiki/JavaScript/wiki/Functions)
