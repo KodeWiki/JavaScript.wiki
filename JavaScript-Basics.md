@@ -81,6 +81,7 @@ console.log(Number('three'))        // NaN
 ```
 
 ### Booleans
+- Boolean value `true`, `false`
 - Boolean Operators `&&`, `||`, `==`, `!`, `!=`, `<=`, `>=`
 - `&&` and `||` operators : returns last value required for computation of expression. Also in case of these operators an expression is evaluated if necessary
 
