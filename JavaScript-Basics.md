@@ -101,7 +101,7 @@ isTrue(0)
 isTrue(1)
 ```
 
-### Conditional Statements
+### Conditional Statements and Loops
 ##### `if-else` statement
 ```javascript
 var num = 1
