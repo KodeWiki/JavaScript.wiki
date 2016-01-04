@@ -13,9 +13,11 @@ var nan = 2 / 'string'  // NaN : Non-sensical mathematical operation
 `NaN` is number which represents a non-sensical mathematical statement. To check if a variable is `NaN`, `isNaN()` method should be used
 ```javascript
 typeof NaN                  // 'number'
+
 isNaN(3)                    // false
 isNaN('3')                  // false
 isNaN('three')              // true
+
 console.log(NaN == NaN)     // one non-sensical math op is not equal to other
 (9 / 0) === (8 / 0)         // true! how can one infinite number be equal to another ?
 ```
