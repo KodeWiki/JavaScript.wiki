@@ -41,7 +41,7 @@ console.log(null && 'b')            // null
 ```
 ```javascript
 function isTrue(val) {
-    boolVal = val ? true : false    // alernative : Boolean(val)
+    boolVal = val ? true : false    // alternative : Boolean(val)
     console.log(val + ' is ' + boolVal)
 }
 
