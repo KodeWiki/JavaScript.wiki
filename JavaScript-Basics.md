@@ -42,7 +42,7 @@ console.log('abc' === 'abc')        // true
 // uppercase letters have less value than lower case symbols
 ```
 
-### Conversion b/w one type to another
+### Type Coercion
 **Automatic type coercion -** When an operator is applied to wrong type of values then js quietly tries converting them to suitable type
 ```javascript
 console.log('5' - 1)                // 4
