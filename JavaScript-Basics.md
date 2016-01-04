@@ -98,13 +98,15 @@ function isTrue(val) {
     console.log(val + ' is ' + boolVal)
 }
 
-isTrue(NaN)
-isTrue(null)
-isTrue(undefined)
-isTrue('')
-isTrue('a')
-isTrue(0)
-isTrue(1)
+isTrue(NaN)            // false
+isTrue(null)           // false
+isTrue(undefined)      // false
+isTrue('')             // false
+isTrue('a')            // true
+isTrue(0)              // false
+isTrue(1)              // true
+isTrue([])             // true
+isTrue({})             // true
 ```
 
 ### Conditional Statements and Loops
