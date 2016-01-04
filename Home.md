@@ -41,7 +41,7 @@ console.log('abc' == 'abc')         // true
 ```
 
 ### Conversion b/w one type to another
-**Automatic type coercion** When an operator is applied to wrong type of values then js quietly tries converting them to suitable type
+**Automatic type coercion -** When an operator is applied to wrong type of values then js quietly tries converting them to suitable type
 ```javascript
 console.log('5' - 1)                // 4
 console.log('5' + 1)                // 51
@@ -60,18 +60,18 @@ console.log(0 == '')                // true
 console.log(0 == '0')               // true
 ```
 
-**Explicit Type Coercion** 
-```javascript
-console.log(Number('34'))           // 34
-console.log(String(34))             // '34'
-console.log(Boolean(undefined))
-```
 For cases where automatic type coercion is not desirable use `===` or `!==`
 ```javascript
 console.log(0 === '0')              // false
 console.log('abc' === 'abc')        // true
 ```
 
+**Explicit Type Coercion** 
+```javascript
+console.log(Number('34'))           // 34
+console.log(String(34))             // '34'
+console.log(Boolean(undefined))     // false
+```
 
 ### Booleans
 - Boolean Operators `&&`, `||`, `==`, `!`, `!=`, `<=`, `>=`
@@ -79,7 +79,7 @@ console.log('abc' === 'abc')        // true
 
 ```javascript
 console.log(null || 'b')            // 'b', useful for setting a fallback value
-                                    // incase runtime value is emtpy or null
+                                    // incase runtime value is empty or null
 console.log('a' || 'b')             // 'a'
 console.log('a' && 'b')             // 'b'
 console.log(null && 'b')            // null
@@ -140,6 +140,6 @@ while (i <= 10) {
 ```javascript
 for (var i = 1, sum = 0; i < 10; i++) {
     sum += i
-    if (i == 5) break;  // similary continue can be used
+    if (i == 5) break;  // similarly continue can be used
 }
 ```
