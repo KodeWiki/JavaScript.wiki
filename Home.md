@@ -33,11 +33,15 @@ console.log(typeof typeof 4.5)      // 'string'
 
 console.log("A new line character is printed by escaping \"\\n\"")
 var concatStr = "con" + "cat" + "e" + "nate"
+
+// String comparision
+console.log('abc' == 'Abc')         // false
+console.log('abc' == 'abc')         // true
+// TODO : explore '<', '>', '>=' and similar operators, uppercase letters have less value than lower case symbols
 ```
 
 ### Conversion b/w one type to another
-##### Automatic type coercion
-When an operator is applied to wrong type of values then js quietly tries converting them to suitable type
+**Automatic type coercion** When an operator is applied to wrong type of values then js quietly tries converting them to suitable type
 ```javascript
 console.log('5' - 1)                // 4
 console.log('5' + 1)                // 51
@@ -56,11 +60,18 @@ console.log(0 == '')                // true
 console.log(0 == '0')               // true
 ```
 
-For cases where automatic type coercion is not desirable use '===' or '!=='
+**Explicit Type Coercion** 
+```javascript
+console.log(Number('34'))           // 34
+console.log(String(34))             // '34'
+console.log(Boolean(undefined))
+```
+For cases where automatic type coercion is not desirable use `===` or `!==`
 ```javascript
 console.log(0 === '0')              // false
 console.log('abc' === 'abc')        // true
 ```
+
 
 ### Booleans
 - Boolean Operators `&&`, `||`, `==`, `!`, `!=`, `<=`, `>=`
