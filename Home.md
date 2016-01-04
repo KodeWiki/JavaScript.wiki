@@ -30,14 +30,16 @@ console.log(NaN == NaN)     // one non-sensical math op is not equal to other
 
 ### Booleans
 - Boolean Operators `&&`, `||`, `==`, `!`, `!=`, `<=`, `>=`
-- '&&' and '||' operators : returns last value required for computation of expression. Also in case of these operators an expression is evaluated if necessary
+- `&&` and `||` operators : returns last value required for computation of expression. Also in case of these operators an expression is evaluated if necessary
 
+```javascript
 console.log(null || 'b')            // 'b', useful for setting a fallback value
                                     // incase runtime value is emtpy or null
 console.log('a' || 'b')             // 'a'
 console.log('a' && 'b')             // 'b'
 console.log(null && 'b')            // null
-
+```
+```javascript
 function isTrue(val) {
     boolVal = val ? true : false    // alernative : Boolean(val)
     console.log(val + ' is ' + boolVal)
@@ -46,3 +48,8 @@ function isTrue(val) {
 isTrue(NaN)
 isTrue(null)
 isTrue(undefined)
+isTrue('')
+isTrue('a')
+isTrue(0)
+isTrue(1)
+```
