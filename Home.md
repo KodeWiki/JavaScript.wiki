@@ -37,7 +37,9 @@ var concatStr = "con" + "cat" + "e" + "nate"
 // String comparision
 console.log('abc' == 'Abc')         // false
 console.log('abc' == 'abc')         // true
-// TODO : explore '<', '>', '>=' and similar operators, uppercase letters have less value than lower case symbols
+console.log('abc' === 'abc')        // true
+// TODO : explore '<', '>', '>=' and similar operators
+// uppercase letters have less value than lower case symbols
 ```
 
 ### Conversion b/w one type to another
