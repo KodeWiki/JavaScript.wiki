@@ -1,12 +1,27 @@
 ### Numbers in Javascript
 
 ```javascript
+var intVar = 10
+typeof intVar           // 'number'
+
 var a = 10.3456e3       // 10345.6
 var inf = -11 / 0       // -Infinity
 var nan = 2 / 'string'  // NaN : Non-sensical mathematical operation
-
-var intVar = 10
-typeof intVar           // 'number'
 ```
 
-#### `undefined` and `null`
+#### `NaN`
+It represents a non-sensical mathematical statement. To check if a variable is `NaN`, `isNaN()` method should be used
+```javascript
+isNaN(3)                    // false
+isNaN('3')                  // false
+isNaN('three')              // true
+console.log(NaN == NaN)     // one non-sensical math op is not equal to other
+```
+
+
+#### `undefined`
+- a variable that does not point to a real value has `undefined` as value
+- a function that does not return anything returns `undefined`
+
+#### `null`
+`TODO` to be completed later
