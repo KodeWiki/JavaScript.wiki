@@ -27,6 +27,40 @@ console.log(NaN == NaN)     // one non-sensical math op is not equal to other
 `TODO` to be completed later
 
 ### Strings
+```javascript
+console.log(typeof 'string')        // 'string'
+console.log(typeof typeof 4.5)      // 'string'
+
+console.log("A new line character is printed by escaping \"\\n\"")
+var concatStr = "con" + "cat" + "e" + "nate"
+```
+
+### Conversion b/w one type to another
+##### Automatic type coercion
+When an operator is applied to wrong type of values then js quietly tries converting them to suitable type
+```javascript
+console.log('5' - 1)                // 4
+console.log('5' + 1)                // 51
+console.log('8' * null)             // 0
+console.log('five' - 2)             // NaN, "five" couldn't convert to number
+console.log(1 == '1')               // true
+
+console.log(null == undefined)      // true, exception : null and undefined
+                                    // have same values!
+
+console.log(false == null)          // false, useful to check if some variable
+                                    // have real value, compare them to null
+                                    // or (undefined).
+console.log(null == 0)              // false, real value vs. null
+console.log(0 == '')                // true
+console.log(0 == '0')               // true
+```
+
+For cases where automatic type coercion is not desirable use '===' or '!=='
+```javascript
+console.log(0 === '0')              // false
+console.log('abc' === 'abc')        // true
+```
 
 ### Booleans
 - Boolean Operators `&&`, `||`, `==`, `!`, `!=`, `<=`, `>=`
@@ -52,4 +86,49 @@ isTrue('')
 isTrue('a')
 isTrue(0)
 isTrue(1)
+```
+
+### Conditional Statements
+##### `if-else` statement
+```javascript
+var num = 1
+if (num < 10)
+    console.log('small')
+else if (num < 100)
+    console.log('medium')
+else
+    console.log('large')
+```
+
+##### `switch-case` statement
+```javascript
+var one = 1
+switch(one) {
+    case '1':
+        console.log('one')
+        break
+    case '2':
+        console.log('two')
+        break
+    default:
+        console.log('no suitable match found')
+}
+```
+
+##### `while` loop
+```javascript
+var i = 0,
+    sum = 0
+while (i <= 10) {
+    sum += i++
+}
+// TODO : do-while loop
+```
+
+##### `for` loop
+```javascript
+for (var i = 1, sum = 0; i < 10; i++) {
+    sum += i
+    if (i == 5) break;  // similary continue can be used
+}
 ```
