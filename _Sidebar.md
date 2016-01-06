@@ -1,4 +1,4 @@
-**[JavaScript Basics](https://github.com/NishantWiki/JavaScript/wiki/JavaScript-Basics)**
+**[Basics](https://github.com/NishantWiki/JavaScript/wiki/Basics)**
 * [Numbers](https://github.com/NishantWiki/JavaScript/wiki/JavaScript-Basics#numbers)
 - [Strings](https://github.com/NishantWiki/JavaScript/wiki/JavaScript-Basics#strings)
 - [Type Coercion](https://github.com/NishantWiki/JavaScript/wiki/JavaScript-Basics#type-coercion)
