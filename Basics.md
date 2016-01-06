@@ -109,7 +109,7 @@ isTrue([])             // true
 isTrue({})             // true
 ```
 
-### Conditional Statements and Loops
+### Conditionals and Loops
 ##### `if-else` statement
 ```javascript
 var num = 1
