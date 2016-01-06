@@ -3,6 +3,6 @@
 - [Strings](https://github.com/NishantWiki/JavaScript/wiki/Basics#strings)
 - [Type Coercion](https://github.com/NishantWiki/JavaScript/wiki/Basics#type-coercion)
 - [Booleans](https://github.com/NishantWiki/JavaScript/wiki/Basics#booleans)
-- [Conditionals and Loops](https://github.com/NishantWiki/JavaScript/wiki/Basics#conditional-statements-and-loops)
+- [Conditionals and Loops](https://github.com/NishantWiki/JavaScript/wiki/Basics#conditionals-and-loops)
 
 **[Functions](https://github.com/NishantWiki/JavaScript/wiki/Functions)**
