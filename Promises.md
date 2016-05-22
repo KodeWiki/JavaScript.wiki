@@ -1,4 +1,11 @@
 ## Promises
+A Promise represents an operation that hasn't completed yet, but is expected in the future. The basic syntax of creating a promise goes something like this
+```js
+new Promise( /* executor */ function(resolve, reject) { ... } );
+```
+* The executor function is executed immediately by the Promise implementation which provides the resolve and reject functions (the executor is called before the Promise constructor even returns the created object). So, we putting a blocking operation inside the executor will defeat the purpose of a promise. We will see this with an example.
+* The resolve and reject functions are bound to the promise and calling them fulfills or rejects the promise, respectively.
+* The executor is expected to initiate some asynchronous work and then, once that completes, call either the resolve or reject function to resolve the promise's final value or else reject it if an error occurred.
 
 First we create very simple synchronous and asynchronous delay functions
 ```js
