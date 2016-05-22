@@ -7,6 +7,14 @@ new Promise( /* executor */ function(resolve, reject) { ... } );
 * The `resolve` and `reject` functions are bound to the promise and calling them **fulfills** or **rejects** the promise, respectively.
 * The executor is expected to initiate some asynchronous work and then, once that completes, call either the `resolve` or `reject` function to resolve the promise's final value or else reject it if an error occurred.
 
+A Promise is in one of these states:
+
+* pending: initial state, not fulfilled or rejected.
+* fulfilled: meaning that the operation completed successfully.
+* rejected: meaning that the operation failed.
+
+A pending promise can become either **fulfilled with a value**, or **rejected with a reason (error)**. When either of these happens, the associated handlers queued up by a promise's `then()` method are called.
+
 First we create very simple synchronous and asynchronous delay functions
 ```js
 // Synchronous Delay function
