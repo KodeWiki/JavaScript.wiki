@@ -1,9 +1,28 @@
 ## Promises
 
-Let's create a blocking delay function first
+First we create very simple synchronous and asynchronous delay functions
 ```js
-function sleep(millis) {
+// Synchronous Delay function
+function sync(millis) {
     var startTime = new Date().getTime();   // current time in ms since epoch
     while(new Date().getTime() < startTime + millis);
 }
+
+// Asynchronous Delay function
+function asyncDelay(millis) {
+    setTimeout(function(msg) {
+        console.log(new Date(), 'After end of ASYNC delay');
+    }, millis);
+}
 ```
+
+Let's test the delay function.
+```js
+console.log(new Date(), 'Start');
+syncDelay(2000);
+console.log(new Date(), 'After calling SYNC delay function');
+asyncDelay(2000);
+console.log(new Date(), 'After calling ASYNC delay function');
+```
+
+
