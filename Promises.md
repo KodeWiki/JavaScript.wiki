@@ -1,5 +1,5 @@
 ## Promises
-A Promise represents an operation that hasn't completed yet, but is expected in the future. The basic syntax of creating a promise goes something like this
+A Promise represents an operation that hasn't completed yet, but is expected in the future. It represents a proxy for a value not necessarily known when the promise is created. The basic syntax of creating a promise goes something like this
 ```js
 new Promise( /* executor */ function(resolve, reject) { ... } );
 ```
