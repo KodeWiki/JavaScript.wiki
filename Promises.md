@@ -25,7 +25,7 @@ asyncDelay(2000);
 console.log(new Date(), 'After calling ASYNC delay function');
 ```
 
-The output of the above will be. Note the order in which the log statements for sync and async functions are printed.  
+The output of the above will be. Note the order in which the log statements for sync and async delay functions are printed.  
 ```bash
 Sun May 22 2016 14:57:38 GMT+0530 (IST) 'Start'
 Sun May 22 2016 14:57:40 GMT+0530 (IST) 'After end of SYNC delay'
