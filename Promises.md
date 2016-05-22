@@ -9,11 +9,11 @@ new Promise( /* executor */ function(resolve, reject) { ... } );
 
 A Promise is in one of these states:
 
-* **Pending** initial state, not fulfilled or rejected.
-* **Fulfilled** meaning that the operation completed successfully.
-* **Rejected** meaning that the operation failed.
+* **Pending - ** initial state, not fulfilled or rejected.
+* **Fulfilled - ** meaning that the operation completed successfully.
+* **Rejected - ** meaning that the operation failed.
 
-A pending promise can become either **fulfilled with a value**, or **rejected with a reason (error)**. When either of these happens, the associated handlers queued up by a promise's `then()` method are called.
+> A pending promise can become either **fulfilled with a value**, or **rejected with a reason (error)**. When either of these happens, the associated handlers queued up by a promise's `then()` method are called.
 
 First we create very simple synchronous and asynchronous delay functions
 ```js
